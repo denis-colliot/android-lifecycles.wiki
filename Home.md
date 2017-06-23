@@ -13,4 +13,4 @@ ViewModel's only responsibility is to manage the data for the UI. **It should ne
 
 
 ## Caution
-Storing a reference to a Context or View in a ViewModel can result in memory leaks. Avoid fields that reference instances of the Context or View classes. The onCleared() method is useful to unsubscribe or clear references to other objects with a longer lifecycle, but not for clearing references to Context or View objects.
+Storing a reference to a Context or View in a ViewModel can result in memory leaks. Avoid fields that reference instances of the Context or View classes. The `onCleared()` method is useful to unsubscribe or clear references to other objects with a longer lifecycle, but not for clearing references to Context or View objects.
