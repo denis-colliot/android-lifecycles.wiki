@@ -9,3 +9,8 @@ In other words, this means that a ViewModel will not be destroyed if its owner i
 The purpose of the ViewModel is to acquire and keep the information that is necessary for an Activity or a Fragment. The Activity or the Fragment should be able to observe changes in the ViewModel. ViewModels usually expose this information via LiveData or Android Data Binding. You can also use any observability construct from you favorite framework.
 
 ViewModel's only responsibility is to manage the data for the UI. **It should never access your view hierarchy or hold a reference back to the Activity or the Fragment.**
+
+
+
+## Caution
+Storing a reference to a Context or View in a ViewModel can result in memory leaks. Avoid fields that reference instances of the Context or View classes. The onCleared() method is useful to unsubscribe or clear references to other objects with a longer lifecycle, but not for clearing references to Context or View objects.
